@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Bàn phím cơ",
+      "price": 1200000
+    },
+    {
+      "id": "2",
+      "name": "Máy tính bàn",
+      "price": 15000000
+    },
+    {
+      "id": "3",
+      "name": "Laptop cơ bản",
+      "price": 22000000
+    }
+  ]
+}
